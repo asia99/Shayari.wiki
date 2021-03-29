@@ -115,3 +115,14 @@ You open your heart knowing that there’s a chance it may be broken one day and
 [love shayari in marathi](https://lovequotes.co.in/love-shayari-in-marathi-140/)
 “There is never a time or place for true love. It happens accidentally, in a heartbeat, in a single flashing, throbbing moment.”
 ― Sarah Dessen, The Truth About Forever.
+
+Yesterday is history, tomorrow is a mystery, today is a gift of God, which is why we call it the present.”
+― Bill Keane.
+[Love Status](https://lovequotes.co.in/love-status/)
+
+“Listen to the mustn'ts, child. Listen to the don'ts. Listen to the shouldn'ts, the impossibles, the won'ts. Listen to the never haves, then listen close to me... Anything can happen, child. Anything can be.”
+― Shel Silverstein.
+[Sad Status](https://lovequotes.co.in/sad-status/)
+
+You may say I'm a dreamer, but I'm not the only one. I hope someday you'll join us. And the world will live as one.”
+― John Lennon.
