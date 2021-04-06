@@ -126,3 +126,24 @@ Yesterday is history, tomorrow is a mystery, today is a gift of God, which is wh
 
 You may say I'm a dreamer, but I'm not the only one. I hope someday you'll join us. And the world will live as one.”
 ― John Lennon.
+[whatsapp dp](https://lovequotes.co.in/whatsapp-dp/)
+Fantasy is escapist, and that is its glory. If a soldier is imprisioned by the enemy, don't we  
+consider it his duty to escape?. . .If we value the freedom of mind and soul, if we're partisans of  
+liberty, then it's our plain duty to escape, and to take as many people with us as we can!”
+― J.R.R. Tolkien.
+
+The most beautiful experience we can have is the mysterious. It is the fundamental emotion that  
+stands at the cradle of true art and true science.”
+― Albert Einstein, The World As I See It.
+
+We are all atheists about most of the gods that humanity has ever believed in. Some of us just go  
+one god further.”
+― Richard Dawkins, The God Delusion.
+
+I was within and without, simultaneously enchanted and repelled by the inexhaustible variety of  
+life.”
+― Fitzgerald F. Scott, The Great Gatsby.
+
+You're not to be so blind with patriotism that you can't face reality. Wrong is wrong, no matter who  
+does it or says it.”
+― Malcolm X, By Any Means Necessary.
